@@ -54,7 +54,7 @@ export const shop = {
   tagline: "تجهیزات شبکه، سرور و ذخیره‌سازی",
   phone: "۰۲۱-۹۱۰۰۸۸۴۵",
   phoneHref: "+982191008845",
-  email: "sales@shopx.ir",
+  email: "sales@cist.ir",
   address: "تهران، خیابان ولیعصر، برج فناوری، طبقه ۱۲",
   hours: "شنبه تا چهارشنبه ۹ تا ۱۸ — پنجشنبه ۹ تا ۱۳",
   socials: [
