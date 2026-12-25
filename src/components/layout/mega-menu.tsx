@@ -55,7 +55,7 @@ function MegaContent({ category }: { category: Category }) {
             size="hero"
           />
           <span className="text-[0.7rem] font-semibold text-primary">
-            پیشنهاد شاپ‌ایکس
+            پیشنهاد سیست
           </span>
           <span className="line-clamp-2 text-xs leading-5 font-medium">
             {featured.name}

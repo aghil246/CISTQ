@@ -49,8 +49,8 @@ export type Product = {
 }
 
 export const shop = {
-  name: "شاپ‌ایکس",
-  latinName: "ShopX",
+  name: "سیست",
+  latinName: "CIST",
   tagline: "تجهیزات شبکه، سرور و ذخیره‌سازی",
   phone: "۰۲۱-۹۱۰۰۸۸۴۵",
   phoneHref: "+982191008845",
@@ -443,7 +443,7 @@ export const footerLinks = [
     ],
   },
   {
-    title: "شاپ‌ایکس",
+    title: "سیست",
     links: ["درباره ما", "تماس با ما", "فرصت‌های شغلی", "وبلاگ فنی", "نمایندگی‌ها"],
   },
   {

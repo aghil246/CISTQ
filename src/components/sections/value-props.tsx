@@ -9,7 +9,7 @@ export function ValueProps() {
     <section className="py-16 lg:py-20">
       <div className={containerClass}>
         <SectionHeading
-          eyebrow="چرا شاپ‌ایکس؟"
+          eyebrow="چرا سیست؟"
           title="خریدی که خیالتان را راحت می‌کند"
           description="ما فقط فروشنده نیستیم؛ در انتخاب، خرید و راه‌اندازی تجهیزات شبکه در کنار شما هستیم."
         />

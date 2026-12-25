@@ -38,7 +38,7 @@ export function FeaturedProducts() {
       <div className={containerClass}>
         <SectionHeading
           eyebrow="فروشگاه"
-          title="محصولات برگزیده شاپ‌ایکس"
+          title="محصولات برگزیده سیست"
           description="منتخبی از پرتقاضاترین تجهیزات شبکه با قیمت رقابتی و موجودی واقعی انبار."
         />
 
