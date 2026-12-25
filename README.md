@@ -76,3 +76,4 @@ npx farsiui@latest add <component-name>
 ```
 
 فهرست کامپوننت‌ها: `npx farsiui@latest search @farsiui`
+> ✅ این خط برای بررسی روند ویرایش و ارسال به گیت‌هاب اضافه شده است.
